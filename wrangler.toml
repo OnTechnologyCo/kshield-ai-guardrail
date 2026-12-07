@@ -1,0 +1,17 @@
+name = "kshield-ai-guardrail-api"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+SERVICE_VERSION = "1.0.0"
+ENFORCE_AUTH = "false"
+X402_PRICE_USDC_ATOMIC = "2000"
+X402_NETWORK = "eip155:8453"
+X402_ASSET_USDC = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+X402_FACILITATOR_URL = "https://x402.org/facilitator"
+
+# Set production secrets via Wrangler CLI (never commit secrets):
+#   npx wrangler secret put RAPIDAPI_PROXY_SECRET
+#   npx wrangler secret put X402_PAY_TO
+# Then set ENFORCE_AUTH = "true" when live on RapidAPI Hub + x402.

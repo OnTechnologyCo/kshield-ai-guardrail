@@ -1,0 +1,24 @@
+{
+  "name": "kshield-ai-guardrail-api",
+  "version": "1.0.0",
+  "description": "K-Shield AI Guardrail & APAC PII API — Zero-retention sub-5ms Korean/APAC PII checksum redaction, reversible LLM tokenization, bilingual KR/EN prompt injection firewall & MCP tool poisoning auditor (RapidAPI + x402 dual monetization).",
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "test": "node test/test_all.js",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "export:openapi": "node scripts/export_openapi.js"
+  },
+  "keywords": [
+    "ai-guardrail",
+    "pii-redaction",
+    "korean-pipa",
+    "prompt-injection",
+    "mcp-security",
+    "rapidapi",
+    "x402",
+    "cloudflare-workers"
+  ],
+  "license": "MIT"
+}
